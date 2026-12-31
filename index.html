@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ave TV - Estúdio de Televisão</title>
+  <meta name="description" content="Ave TV - Estúdio de televisão. Notícias, programas, produção e emissão em direto.">
+  <link rel="icon" href="img/logo.jpg">
+  <meta name="theme-color" content="#e53935">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container inner">
+      <div class="live-pill"><span class="dot"></span> EM DIRETO <span style="color:#a7b0ba;font-weight:500;margin-left:6px">Estúdio Ave TV</span></div>
+      <div class="links">
+        <a href="ramal.html">Ramal</a>
+        <a href="estudio.html">Estúdio</a>
+        <a href="painel.html" data-auth="user">Painel</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Ave TV início">
+        <div class="logo-mark"><img src="img/logo.jpg" alt="Logótipo Ave TV"></div>
+        <div>
+          <div class="brand-name">Ave <span>TV</span></div>
+          <div class="brand-sub">Estúdio de Televisão</div>
+        </div>
+      </a>
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="index.html" class="active">Início</a>
+        <a href="#programas">Programas</a>
+        <a href="ramal.html">Ramal</a>
+        <a href="estudio.html">Estúdio</a>
+        <a href="login.html" class="btn small outline" data-auth="guest">Entrar</a>
+        <a href="registo.html" class="btn small" data-auth="guest">Criar conta</a>
+        <a href="painel.html" class="btn small ghost" data-auth="user" style="display:none">O meu painel</a>
+        <a href="#" class="btn small outline" data-auth="user" data-action="logout" style="display:none">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container inner">
+        <div>
+          <div class="kicker">A tua televisão, ao vivo</div>
+          <h1>Um estúdio feito para <span class="accent">contar histórias</span>.</h1>
+          <p class="lead">A Ave TV é um estúdio de televisão dedicado à produção, emissão e ligação com a comunidade. Notícias, entretenimento e programas em direto — com uma equipa pronta para entrar no ar.</p>
+          <div class="hero-actions">
+            <a class="btn" href="registo.html" data-auth="guest">Criar conta</a>
+            <a class="btn outline" href="login.html" data-auth="guest">Entrar</a>
+            <a class="btn" href="painel.html" data-auth="user" style="display:none">Ir para o painel</a>
+            <a class="btn outline" href="estudio.html">Ver o estúdio</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>24/7</strong>Operação</div>
+            <div><strong>HD</strong>Produção</div>
+            <div><strong>Ao vivo</strong>Emissão</div>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-label"><span>Programação de hoje</span><span class="on-air">NO AR</span></div>
+          <div class="program">
+            <div class="program-time">08:00</div>
+            <div class="program-name">Bom Dia Ave</div>
+            <div class="program-desc">Notícias, meteorologia e agenda da região.</div>
+          </div>
+          <div class="program">
+            <div class="program-time">13:00</div>
+            <div class="program-name">Jornal da Ave</div>
+            <div class="program-desc">O essencial do dia, em direto do estúdio.</div>
+          </div>
+          <div class="program">
+            <div class="program-time">21:00</div>
+            <div class="program-name">Ave em Foco</div>
+            <div class="program-desc">Entrevistas e grandes reportagens.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programas">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">O que fazemos</div>
+          <h2>Produção televisiva de ponta a ponta.</h2>
+          <p>Da ideia à emissão, a Ave TV reúne equipa, estúdio e tecnologia para levar o melhor conteúdo ao ecrã.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon">&#9654;</div>
+            <h3>Emissão em direto</h3>
+            <p>Transmissão ao vivo com controlo de realização, grafismo e som a partir do nosso estúdio.</p>
+            <span class="tag">Estúdio</span>
+          </div>
+          <div class="card">
+            <div class="card-icon">&#9634;</div>
+            <h3>Produção de programas</h3>
+            <p>Desenvolvimento de formatos, gravação, edição e pós-produção para televisão e digital.</p>
+            <span class="tag">Produção</span>
+          </div>
+          <div class="card">
+            <div class="card-icon">&#9733;</div>
+            <h3>Área de clientes</h3>
+            <p>Acesso reservado para clientes e equipa, com gestão por perfis: cliente, subgerente, gerente e administrador.</p>
+            <span class="tag">Acesso</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Plataformas</div>
+          <h2>Um ecossistema Ave TV.</h2>
+          <p>Acede às diferentes áreas do estúdio conforme o teu perfil.</p>
+        </div>
+        <div class="grid-3">
+          <a class="card" href="index.html">
+            <div class="card-icon">&#8962;</div>
+            <h3>Site principal</h3>
+            <p>O portal público da Ave TV com programação, notícias e acesso à conta.</p>
+            <span class="tag">avetv.vercel.app</span>
+          </a>
+          <a class="card" href="ramal.html">
+            <div class="card-icon">&#9742;</div>
+            <h3>Ramal</h3>
+            <p>Lista de extensões internas da equipa, para comunicação rápida dentro do estúdio.</p>
+            <span class="tag">ramalatv.vercel.app</span>
+          </a>
+          <a class="card" href="estudio.html">
+            <div class="card-icon">&#9673;</div>
+            <h3>Estúdio de TV</h3>
+            <p>Painel de controlo do estúdio: estado de emissão, câmaras e operação.</p>
+            <span class="tag">studioatv.vercel.app</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="brand-name">Ave <span>TV</span></div>
+          <div style="color:#a7b0ba;font-size:.9rem">Estúdio de Televisão</div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Início</a>
+          <a href="ramal.html">Ramal</a>
+          <a href="estudio.html">Estúdio</a>
+          <a href="login.html">Entrar</a>
+          <a href="registo.html">Criar conta</a>
+        </div>
+      </div>
+      <div class="copy">
+        <span>&copy; 2026 Ave TV. Criada por Filipe Pereira. Empresa (ainda fictícia — ah, que triste...): FLDA.</span>
+        <span>Feito com foco na emissão.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
+</body>
+</html>

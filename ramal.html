@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramal - Ave TV</title>
+  <meta name="description" content="Ramal interno da Ave TV - extensões da equipa.">
+  <link rel="icon" href="img/logo.jpg">
+  <meta name="theme-color" content="#e53935">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container inner">
+      <div class="live-pill"><span class="dot"></span> RAMAL INTERNO <span style="color:#a7b0ba;font-weight:500;margin-left:6px">Ave TV</span></div>
+      <div class="links"><a href="index.html">Site</a><a href="estudio.html">Estúdio</a><a href="painel.html">Painel</a></div>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo-mark"><img src="img/logo.jpg" alt="Logótipo Ave TV"></div>
+        <div>
+          <div class="brand-name">Ave <span>TV</span></div>
+          <div class="brand-sub">Ramal</div>
+        </div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="ramal.html" class="active">Ramal</a>
+        <a href="estudio.html">Estúdio</a>
+        <a href="login.html" class="btn small outline" data-auth="guest">Entrar</a>
+        <a href="painel.html" class="btn small ghost" data-auth="user" style="display:none">Painel</a>
+        <a href="#" class="btn small outline" data-auth="user" data-action="logout" style="display:none">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:10px">
+      <div class="container" style="padding:50px 0 30px">
+        <div class="kicker">Comunicação interna</div>
+        <h1>Ramal <span class="accent">Ave TV</span></h1>
+        <p class="lead">Extensões internas da equipa do estúdio. Liga rapidamente ao setor certo.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Extensões</div>
+          <h2>Diretório de ramais</h2>
+          <p>Contactos internos por departamento.</p>
+        </div>
+        <div class="ramal-grid">
+          <div class="ramal">
+            <div class="ext">100</div>
+            <div class="name">Receção / Central</div>
+            <div class="dept">Geral</div>
+            <span class="status online">Disponível</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">101</div>
+            <div class="name">Administração</div>
+            <div class="dept">Administradores</div>
+            <span class="status online">Disponível</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">110</div>
+            <div class="name">Gerência</div>
+            <div class="dept">Gerentes</div>
+            <span class="status busy">Ocupado</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">111</div>
+            <div class="name">Subgerência</div>
+            <div class="dept">Subgerentes</div>
+            <span class="status online">Disponível</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">200</div>
+            <div class="name">Realização</div>
+            <div class="dept">Estúdio</div>
+            <span class="status online">Disponível</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">201</div>
+            <div class="name">Controlo Técnico</div>
+            <div class="dept">Estúdio</div>
+            <span class="status away">Ausente</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">202</div>
+            <div class="name">Som / Áudio</div>
+            <div class="dept">Estúdio</div>
+            <span class="status online">Disponível</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">300</div>
+            <div class="name">Redação</div>
+            <div class="dept">Notícias</div>
+            <span class="status online">Disponível</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">301</div>
+            <div class="name">Produção</div>
+            <div class="dept">Programas</div>
+            <span class="status busy">Ocupado</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">400</div>
+            <div class="name">Apoio a Clientes</div>
+            <div class="dept">Comercial</div>
+            <span class="status online">Disponível</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">500</div>
+            <div class="name">Grafismo</div>
+            <div class="dept">Criativo</div>
+            <span class="status away">Ausente</span>
+          </div>
+          <div class="ramal">
+            <div class="ext">900</div>
+            <div class="name">Emergência / Segurança</div>
+            <div class="dept">Geral</div>
+            <span class="status online">Disponível</span>
+          </div>
+        </div>
+        <div class="notice" style="margin-top:24px">
+          <strong>Nota:</strong> Este ramal é uma demonstração. Para chamadas reais, integra com um sistema VoIP/SIP.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy"><span>&copy; 2026 Ave TV - Ramal. Criada por Filipe Pereira · FLDA.</span><span><a href="index.html">Voltar ao site</a></span></div>
+    </div>
+  </footer>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
+</body>
+</html>

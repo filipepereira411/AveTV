@@ -1,0 +1,19 @@
+{
+  "name": "Ave TV - Estúdio de Televisão",
+  "short_name": "Ave TV",
+  "description": "Ave TV - Estúdio de televisão. Site, ramal e estúdio.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#e53935",
+  "lang": "pt-PT",
+  "icons": [
+    {
+      "src": "img/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

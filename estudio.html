@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estúdio - Ave TV</title>
+  <meta name="description" content="Painel do estúdio de televisão Ave TV.">
+  <link rel="icon" href="img/logo.jpg">
+  <meta name="theme-color" content="#e53935">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container inner">
+      <div class="live-pill"><span class="dot"></span> CONTROLO DE ESTÚDIO <span style="color:#a7b0ba;font-weight:500;margin-left:6px">Ave TV</span></div>
+      <div class="links"><a href="index.html">Site</a><a href="ramal.html">Ramal</a><a href="painel.html">Painel</a></div>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo-mark"><img src="img/logo.jpg" alt="Logótipo Ave TV"></div>
+        <div>
+          <div class="brand-name">Ave <span>TV</span></div>
+          <div class="brand-sub">Estúdio de TV</div>
+        </div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="ramal.html">Ramal</a>
+        <a href="estudio.html" class="active">Estúdio</a>
+        <a href="login.html" class="btn small outline" data-auth="guest">Entrar</a>
+        <a href="painel.html" class="btn small ghost" data-auth="user" style="display:none">Painel</a>
+        <a href="#" class="btn small outline" data-auth="user" data-action="logout" style="display:none">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:10px">
+      <div class="container" style="padding:50px 0 30px">
+        <div class="kicker">Operação</div>
+        <h1>Estúdio <span class="accent">Ave TV</span></h1>
+        <p class="lead">Painel de controlo do estúdio: emissão, câmaras e estado da operação.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid-2" style="align-items:start">
+          <div>
+            <div class="screen">
+              <div class="screen-bar">
+                <div style="display:flex;align-items:center;gap:10px"><span class="on-air">NO AR</span> <strong>Programa:</strong> <span style="color:#cfd7df">Ave em Foco</span></div>
+                <div class="tally">
+                  <span class="tally-light red"></span>
+                  <span class="tally-light green"></span>
+                  <span style="color:#a7b0ba;font-size:.8rem">REC</span>
+                </div>
+              </div>
+              <div class="screen-body">
+                <div>
+                  <div class="big">AVE <span>TV</span></div>
+                  <p>Sinal de programa • 1080p • 25fps</p>
+                  <p style="margin-top:14px;font-size:.85rem;color:#7f8a95">Pré-visualização do estúdio (demonstração)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="card" style="margin-bottom:18px">
+              <h3>Estado da emissão</h3>
+              <p style="margin-bottom:14px">Resumo operacional do estúdio.</p>
+              <div style="display:grid;gap:10px;font-size:.93rem">
+                <div style="display:flex;justify-content:space-between;border-bottom:1px solid #252c35;padding-bottom:8px"><span style="color:#a7b0ba">Emissão</span><strong style="color:#8fdca8">No ar</strong></div>
+                <div style="display:flex;justify-content:space-between;border-bottom:1px solid #252c35;padding-bottom:8px"><span style="color:#a7b0ba">Câmara ativa</span><strong>CAM 1</strong></div>
+                <div style="display:flex;justify-content:space-between;border-bottom:1px solid #252c35;padding-bottom:8px"><span style="color:#a7b0ba">Áudio</span><strong style="color:#8fdca8">OK</strong></div>
+                <div style="display:flex;justify-content:space-between;border-bottom:1px solid #252c35;padding-bottom:8px"><span style="color:#a7b0ba">Grafismo</span><strong style="color:#8fdca8">Pronto</strong></div>
+                <div style="display:flex;justify-content:space-between"><span style="color:#a7b0ba">Gravação</span><strong style="color:#ffb3b1">A gravar</strong></div>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Acesso por perfil</h3>
+              <p>O controlo operacional é destinado à equipa.</p>
+              <div class="perms">
+                <span class="perm no">Guest</span>
+                <span class="perm no">Cliente</span>
+                <span class="perm yes">Subgerente</span>
+                <span class="perm yes">Gerente</span>
+                <span class="perm yes">Administrador</span>
+              </div>
+              <div style="margin-top:16px" data-auth="guest">
+                <a class="btn small" href="login.html">Entrar para aceder</a>
+              </div>
+              <div style="margin-top:16px;display:none" data-auth="user">
+                <span style="color:#a7b0ba;font-size:.9rem">Sessão: </span><strong data-user-name></strong>
+                <span class="role-badge" data-user-role style="margin-left:8px">Visitante</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Câmaras</div>
+          <h2>Fontes do estúdio</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card"><h3>CAM 1</h3><p>Plano geral do estúdio.</p><span class="tag">No ar</span></div>
+          <div class="card"><h3>CAM 2</h3><p>Plano de apresentador.</p><span class="tag">Pronta</span></div>
+          <div class="card"><h3>CAM 3</h3><p>Plano de convidados / detalhe.</p><span class="tag">Pronta</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy"><span>&copy; 2026 Ave TV - Estúdio. Criada por Filipe Pereira · FLDA.</span><span><a href="index.html">Voltar ao site</a></span></div>
+    </div>
+  </footer>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
+</body>
+</html>

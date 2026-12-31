@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar conta - Ave TV</title>
+  <link rel="icon" href="img/logo.jpg">
+  <meta name="theme-color" content="#e53935">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container inner">
+      <div class="live-pill"><span class="dot"></span> EM DIRETO <span style="color:#a7b0ba;font-weight:500;margin-left:6px">Estúdio Ave TV</span></div>
+      <div class="links"><a href="index.html">Voltar ao site</a></div>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo-mark"><img src="img/logo.jpg" alt="Logótipo Ave TV"></div>
+        <div>
+          <div class="brand-name">Ave <span>TV</span></div>
+          <div class="brand-sub">Estúdio de Televisão</div>
+        </div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="ramal.html">Ramal</a>
+        <a href="estudio.html">Estúdio</a>
+        <a href="login.html" class="btn small outline" data-auth="guest">Entrar</a>
+        <a href="painel.html" class="btn small ghost" data-auth="user" style="display:none">O meu painel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-wrap wide">
+      <div class="auth-card">
+        <div class="kicker">Registo</div>
+        <h1>Criar conta</h1>
+        <p class="sub">Cria a tua conta para aceder à área reservada da Ave TV.</p>
+
+        <div id="register-msg" class="msg"></div>
+
+        <form id="register-form" novalidate>
+          <div class="field">
+            <label for="name">Nome completo</label>
+            <input type="text" id="name" name="name" placeholder="O teu nome" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="o.teu@email.pt" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="role">Tipo de conta</label>
+            <select id="role" name="role">
+              <option value="cliente" selected>Cliente</option>
+              <option value="subgerente">Subgerente</option>
+              <option value="gerente">Gerente</option>
+              <option value="administrador">Administrador</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="password">Palavra-passe</label>
+            <input type="password" id="password" name="password" placeholder="Mínimo 6 caracteres" autocomplete="new-password" required>
+          </div>
+          <div class="field">
+            <label for="password2">Confirmar palavra-passe</label>
+            <input type="password" id="password2" name="password2" placeholder="Repete a palavra-passe" autocomplete="new-password" required>
+          </div>
+          <button type="submit" class="btn full">Criar conta</button>
+        </form>
+
+        <div class="notice">
+          <strong>Nota:</strong> O registo é uma demonstração local (guardado no teu navegador). Visitantes sem conta navegam como <strong>guest</strong>.
+        </div>
+
+        <div class="auth-alt">
+          Já tens conta? <a href="login.html">Entrar</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy"><span>&copy; 2026 Ave TV. Criada por Filipe Pereira · FLDA.</span><span><a href="index.html">Voltar ao site</a></span></div>
+    </div>
+  </footer>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
+</body>
+</html>

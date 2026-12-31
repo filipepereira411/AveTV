@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel - Ave TV</title>
+  <link rel="icon" href="img/logo.jpg">
+  <meta name="theme-color" content="#e53935">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-require-auth="true">
+  <div class="topbar">
+    <div class="container inner">
+      <div class="live-pill"><span class="dot"></span> EM DIRETO <span style="color:#a7b0ba;font-weight:500;margin-left:6px">Estúdio Ave TV</span></div>
+      <div class="links"><a href="index.html">Site</a><a href="ramal.html">Ramal</a><a href="estudio.html">Estúdio</a></div>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo-mark"><img src="img/logo.jpg" alt="Logótipo Ave TV"></div>
+        <div>
+          <div class="brand-name">Ave <span>TV</span></div>
+          <div class="brand-sub">Estúdio de Televisão</div>
+        </div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="ramal.html">Ramal</a>
+        <a href="estudio.html">Estúdio</a>
+        <a href="painel.html" class="active">Painel</a>
+        <a href="#" class="btn small outline" data-action="logout">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="dash-hero">
+      <div class="container inner">
+        <div>
+          <div class="kicker">Área reservada</div>
+          <h1>Olá, <span data-user-name>Utilizador</span></h1>
+          <p><span data-user-email></span> &nbsp;·&nbsp; <span class="role-badge" data-user-role>Visitante</span></p>
+        </div>
+        <div>
+          <a class="btn outline" href="estudio.html">Abrir estúdio</a>
+        </div>
+      </div>
+    </div>
+
+    <section style="padding-top:32px">
+      <div class="container">
+        <div class="stats">
+          <div class="stat"><div class="num" id="stat-total">0</div><div class="lbl">Contas registadas</div></div>
+          <div class="stat"><div class="num" id="stat-clientes">0</div><div class="lbl">Clientes</div></div>
+          <div class="stat"><div class="num" id="stat-equipa">0</div><div class="lbl">Equipa (admin/gerência)</div></div>
+          <div class="stat"><div class="num" id="stat-sessao">-</div><div class="lbl">O teu perfil</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Permissões</div>
+          <h2>Acesso por perfil</h2>
+          <p>Cada perfil tem permissões adequadas à sua função na Ave TV.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Visitante (guest)</h3>
+            <p>Pode ver o site público e a programação.</p>
+            <div class="perms">
+              <span class="perm yes">Ver site</span>
+              <span class="perm yes">Ver programação</span>
+              <span class="perm no">Painel</span>
+              <span class="perm no">Ramal interno</span>
+              <span class="perm no">Controlo de estúdio</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Cliente</h3>
+            <p>Acesso à área reservada e conteúdos de cliente.</p>
+            <div class="perms">
+              <span class="perm yes">Site + painel</span>
+              <span class="perm yes">Ver ramal</span>
+              <span class="perm no">Gerir utilizadores</span>
+              <span class="perm no">Controlo de estúdio</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Subgerente</h3>
+            <p>Apoia a gerência e gere operações do dia a dia.</p>
+            <div class="perms">
+              <span class="perm yes">Painel completo</span>
+              <span class="perm yes">Ver utilizadores</span>
+              <span class="perm yes">Operação de estúdio</span>
+              <span class="perm no">Administração total</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Gerente</h3>
+            <p>Gere equipa, programação e operação do estúdio.</p>
+            <div class="perms">
+              <span class="perm yes">Tudo do subgerente</span>
+              <span class="perm yes">Gestão de equipa</span>
+              <span class="perm yes">Controlo de emissão</span>
+              <span class="perm no">Config. de sistema</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Administrador</h3>
+            <p>Controlo total da plataforma e configurações.</p>
+            <div class="perms">
+              <span class="perm yes">Acesso total</span>
+              <span class="perm yes">Gestão de contas</span>
+              <span class="perm yes">Configurações</span>
+              <span class="perm yes">Estúdio + ramal</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>A tua sessão</h3>
+            <p>Estás autenticado na Ave TV.</p>
+            <p style="margin-top:12px"><span class="role-badge" data-user-role>Visitante</span></p>
+            <p style="margin-top:12px;color:#a7b0ba;font-size:.9rem">Usa o botão <strong>Sair</strong> no topo para terminar a sessão.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0;display:none" id="users-admin-wrap">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Gestão</div>
+          <h2>Utilizadores registados</h2>
+          <p>Visível para Subgerente, Gerente e Administrador.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Nome</th><th>E-mail</th><th>Perfil</th><th>Registo</th></tr>
+            </thead>
+            <tbody id="users-table-body">
+              <tr><td colspan="4" class="empty">A carregar...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy"><span>&copy; 2026 Ave TV. Criada por Filipe Pereira · FLDA.</span><span><a href="#" data-action="logout">Terminar sessão</a></span></div>
+    </div>
+  </footer>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
+</body>
+</html>
