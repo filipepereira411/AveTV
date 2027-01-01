@@ -9,6 +9,8 @@ const ASSETS = [
   "/painel.html",
   "/ramal.html",
   "/estudio.html",
+  "/audio-video.html",
+  "/js/studio.js",
   "/css/style.css",
   "/js/auth.js",
   "/js/app.js",

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Áudio e Vídeo - Ave TV</title>
+  <meta name="description" content="Áudio e vídeo da Ave TV - monitor de câmara e microfone.">
+  <link rel="icon" href="img/logo.jpg">
+  <meta name="theme-color" content="#e53935">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container inner">
+      <div class="live-pill"><span class="dot"></span> ÁUDIO E VÍDEO <span style="color:#a7b0ba;font-weight:500;margin-left:6px">Ave TV</span></div>
+      <div class="links"><a href="index.html">Site</a><a href="ramal.html">Ramal</a><a href="estudio.html">Estúdio</a></div>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo-mark"><img src="img/logo.jpg" alt="Logótipo Ave TV"></div>
+        <div>
+          <div class="brand-name">Ave <span>TV</span></div>
+          <div class="brand-sub">Áudio e Vídeo</div>
+        </div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="ramal.html">Ramal</a>
+        <a href="estudio.html">Estúdio</a>
+        <a href="audio-video.html" class="active">Áudio e Vídeo</a>
+        <a href="login.html" class="btn small outline" data-auth="guest">Entrar</a>
+        <a href="painel.html" class="btn small ghost" data-auth="user" style="display:none">Painel</a>
+        <a href="#" class="btn small outline" data-auth="user" data-action="logout" style="display:none">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:10px">
+      <div class="container" style="padding:50px 0 30px">
+        <div class="kicker">Produção</div>
+        <h1>Áudio e <span class="accent">Vídeo</span></h1>
+        <p class="lead">Monitor de câmara e microfone no navegador, mais o áudio da Ave TV. A pré-visualização é local (no teu dispositivo) — não envia sinal para a internet.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid-2" style="align-items:start">
+          <div class="card">
+            <div class="kicker">Vídeo</div>
+            <h2 style="font-size:1.5rem">Câmara / monitor</h2>
+            <p style="color:#a7b0ba;margin-bottom:14px">Usa a câmara e o microfone do dispositivo (getUserMedia). Ideal para teste de estúdio local.</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+              <button class="btn" id="cam-start" type="button">Ligar câmara/microfone</button>
+              <button class="btn outline" id="cam-stop" type="button" style="display:none">Desligar</button>
+            </div>
+            <div id="cam-status" style="color:#a7b0ba;font-size:.92rem;margin-bottom:12px">Câmara desligada.</div>
+            <div class="screen">
+              <div class="screen-bar"><span><strong>Monitor local</strong> <span style="color:#a7b0ba">• câmara/microfone</span></span><span class="on-air" style="background:#444">PREVIEW</span></div>
+              <div style="background:#050607;aspect-ratio:16/9">
+                <video id="cam-video" autoplay playsinline muted style="width:100%;height:100%;object-fit:cover;display:block"></video>
+              </div>
+            </div>
+            <p style="color:#7f8a95;font-size:.85rem;margin-top:12px">Requer HTTPS ou localhost. O navegador pede permissão.</p>
+          </div>
+
+          <div class="card">
+            <div class="kicker">Áudio</div>
+            <h2 style="font-size:1.5rem">Áudio Ave TV</h2>
+            <p style="color:#a7b0ba;margin-bottom:14px">Gravação/sinal de áudio da Ave TV.</p>
+            <audio controls preload="none" style="width:100%">
+              <source src="audio/AveTV.m4a" type="audio/mp4">
+              O teu navegador não suporta áudio.
+            </audio>
+            <p style="color:#7f8a95;font-size:.85rem;margin-top:12px">Ficheiro original: .m4a (pode ser convertido para .mp3 para maior compatibilidade).</p>
+
+            <div class="notice" style="margin-top:20px">
+              <strong>Como funciona uma emissão tipo RTP?</strong><br>
+              Na prática, uma TV como a RTP capta áudio/vídeo em estúdio, envia o sinal por encoders para infraestrutura de emissão (contribuição/IP), e distribui ao público por CDN em formatos como HLS/DASH (e também DVB/IPTV). No navegador, o acesso à câmara/microfone é local (getUserMedia); para "ir para a rede" é preciso um servidor de streaming (WebRTC/RTMP/HLS) e uma rede/infraestrutura preparada.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="copy"><span>&copy; 2026 Ave TV. Criada por Filipe Pereira · FLDA.</span><span><a href="index.html">Voltar ao site</a></span></div>
+    </div>
+  </footer>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/studio.js"></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
+</body>
+</html>
