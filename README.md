@@ -20,4 +20,4 @@ Abrir `index.html` no navegador ou servir a pasta com qualquer servidor estátic
 A autenticação é uma demonstração local (localStorage), adequada para protótipo/static hosting. Para produção, ligar a um backend real.
 
 ---
-Criada por Filipe Pereira. Empresa (ainda fictícia): FLDA.
+Criada por Filipe Pereira. Empresa: FLDA.
