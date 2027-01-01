@@ -1,0 +1,21 @@
+Project Name	Latest Production URL	Updated	Node Version	Status
+avetv	https://avetv-nine.vercel.app	2026-12-31T17:04:28.294Z	26.x	-
+filipecams-3	https://filipecams-3.vercel.app	2026-12-31T13:06:17.389Z	26.x	-
+filipecams-2	https://filipecams-2.vercel.app	2026-12-31T13:06:08.626Z	26.x	-
+filipecams	https://filipecams.vercel.app	2026-12-31T13:05:59.719Z	24.x	-
+filipeos	https://filipeos.vercel.app	2026-12-31T12:56:39.504Z	26.x	-
+gestordetarefas_calendars	https://gestordetarefascalendars.vercel.app	2026-12-30T08:54:56.624Z	26.x	-
+joe	https://joe-rouge.vercel.app	2026-12-29T13:34:02.390Z	26.x	-
+thenugget	https://thenugget-ten.vercel.app	2026-12-29T13:32:09.691Z	26.x	-
+filipesyncs	https://filipesyncs.vercel.app	2026-12-26T12:16:35.897Z	26.x	-
+mapa-rede-local	https://mapa-rede-local.vercel.app	2026-12-26T12:14:57.421Z	26.x	-
+virusdofilipe-not	https://virusdofilipe-not.vercel.app	2026-12-26T11:11:40.418Z	26.x	-
+legitima-camara	https://legitima-camara.vercel.app	2026-12-26T11:11:31.648Z	26.x	-
+pointy-bfdi	https://pointy-bfdi.vercel.app	2026-12-25T15:11:09.532Z	26.x	-
+filipe-jcpereira	https://filipe-jcpereira.vercel.app	2026-12-25T15:10:45.848Z	26.x	-
+filipe-onpc	https://filipe-onpc.vercel.app	2026-12-25T15:09:14.123Z	26.x	-
+pointy	https://pointy-pied.vercel.app	2026-12-19T18:58:23.172Z	26.x	-
+filipeai	https://filipeai-liart.vercel.app	2026-12-19T14:48:56.540Z	26.x	-
+barts	https://barts-peach.vercel.app	2026-12-18T18:40:26.706Z	26.x	-
+barts_johndog	https://bartsjohndog.vercel.app	2026-12-18T18:39:24.558Z	26.x	-
+impressora-et-2751	https://impressora-et-2751.vercel.app	2026-12-18T08:11:02.606Z	26.x	-

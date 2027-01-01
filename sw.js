@@ -13,6 +13,8 @@ const ASSETS = [
   "/js/auth.js",
   "/js/app.js",
   "/img/logo.jpg",
+  "/img/criador.jpg",
+  "/audio/AveTV.m4a",
   "/manifest.webmanifest"
 ];
 
